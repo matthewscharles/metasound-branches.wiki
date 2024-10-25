@@ -12,10 +12,18 @@ Inputs:
 - Density offset (float)
 
 Outputs:
-- Impulse Output
+- Impulse output
 
 
 # SaH
+Inputs:
+- Signal (audio)
+- Trigger (audio)
+- Trigger threshold (float)
+
+Outputs:
+- Sampled output
+
 
 # SaH Bank
 
