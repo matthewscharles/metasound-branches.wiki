@@ -6,10 +6,12 @@
 | `Slew`    | A slew limiter to smooth out the rise and fall times of an audio signal. |
 
 # Dust
+
 Inputs:
 - Density (audio)
 - Density offset (float)
-Outputs
+
+Outputs:
 - Impulse Output
 
 
