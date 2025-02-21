@@ -6,3 +6,7 @@ There is still a bit of work to do around refactoring the code to fit with the c
 
 Currently turning my attention to sequences and arrays:
 - [Project](https://github.com/users/matthewscharles/projects/5)
+
+Some of the most satisfying developments have been around handling arrays, which have always been a little difficult to approach given that the variables can only be set from one place on the graph. 
+
+My solution this week has been to develop something like the `Value` node for other types (very similar to `Route`).  The array is stored at the input and held until another process is performed. This currently exists in the Array Reverse node that I have created, and I think it could be used as a template for other processes -- first of all, an `Array Route` node as a basic building block.
