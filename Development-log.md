@@ -1,3 +1,12 @@
+## 02/22
+
+Woke up thinking about expression evaluators, and how I find myself approaching Pd now after a few years of mostly coding with text.
+
+![pd](https://github.com/matthewscharles/metasound-branches/raw/main/docs/Pd_implementations/SaH_audiorate_Pd.png)
+
+- [Sample and hold example]https://github.com/matthewscharles/metasound-branches/blob/main/docs/Pd_implementations/SaH_Pd.md
+
+
 ## 02/21
 
 Now that the first version of the project is complete and released on Fab, I feel a bit of freedom to explore some other topics with the confidence that the code will run and can be distributed.
